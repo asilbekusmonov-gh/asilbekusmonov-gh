@@ -13,7 +13,7 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 <p>
   <a href="https://www.linkedin.com/in/usmonov-asilbek/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/asilbekusmonov-gh" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
-  <a href="https://t.me/asilbekusmonov" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48" alt="Telegram"></a>
+  <a href="https://t.me/UsmonovAsiIbek" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48" alt="Telegram"></a>
   <a href="mailto:asilbekusmonovv17@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail"></a>
 </p>
 
@@ -21,21 +21,23 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 
 <h3>🛠 Languages and Tools:</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git,swagger" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git" alt="Skills" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
 </p>
 
 <hr>
 
 <h3>🤖 AI & Productivity:</h3>
 <p>
-  <img src="https://img.shields.io/badge/CLAUDE_CODE-D97757?style=for-the-badge&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/GEMINI_CLI-8E75B2?style=for-the-badge&logoColor=white" alt="Gemini CLI">
-  <img src="https://img.shields.io/badge/PROMPT_ENGINEERING-1C71D8?style=for-the-badge&logoColor=white" alt="Prompt Engineering">
-  <img src="https://img.shields.io/badge/AI--ASSISTED_DEV-26A269?style=for-the-badge&logoColor=white" alt="AI Assisted Dev">
-  <img src="https://img.shields.io/badge/ANTIGRAVITY-4285F4?style=for-the-badge&logoColor=white" alt="Antigravity">
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/GitHub_Copilot-2b3137?style=for-the-badge&logo=github-copilot&logoColor=white" alt="GitHub Copilot">
+  <img src="https://img.shields.io/badge/Prompt_Engineering-1C71D8?style=for-the-badge&logoColor=white" alt="Prompt Engineering">
 </p>
-<p><i>I build robust backend features through AI-assisted development — pairing Claude Code & Gemini CLI for code, prompt engineering for precise delegation, and visual browser-driven design (Antigravity) for UI iteration.</i></p>
+<p><i>I actively leverage AI tools (like ChatGPT, Claude, and Copilot) to maximize productivity, accelerate code generation, and automate routine tasks. This allows me to focus on solving complex business logic and designing scalable backend architectures.</i></p>
 
 <hr>
 
