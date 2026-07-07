@@ -1,28 +1,45 @@
-Hi there 👋 I'm Asilbek Usmonov
+<div align="center">
 
-I'm a passionate **Software Engineer** based in Tashkent, Uzbekistan. I specialize in building robust backend architectures, scalable APIs, and dynamic user interfaces. I enjoy tackling complex business logic and automating deployments using modern CI/CD pipelines.
+# Hi there 👋 I'm Asilbek Usmonov
 
-### 🛠️ Tech Stack & Skills
+**Software Engineer (Python Backend)** based in Tashkent, Uzbekistan. <br>
+I specialize in building robust backend architectures, scalable APIs, and automating deployments using modern CI/CD pipelines.
 
-**Backend & Architecture**
-- 🐍 Python, Django 5, Django REST Framework (DRF)
-- 🐘 PostgreSQL, Redis
-- ⚙️ Celery (Background Tasks & Asynchronous Queues)
-- 🔌 RESTful API Design, JWT Authentication, Role-Based Access Control (RBAC)
+<br>
 
-**Frontend & UI**
-- ⚛️ React, Next.js (App Router)
-- 🎨 Tailwind CSS, TypeScript
-- 📱 Telegram Web Apps (TMA) Integration
+<hr>
 
-**DevOps, Tools & Testing**
-- 🐳 Docker & Docker Compose
-- 🚀 CI/CD (GitHub Actions) & Deployment (Render, Vercel, Railway)
-- 🧪 Testing (Pytest, pytest-django)
-- 🤖 LLM Integrations (Google Gemini, Prompt Engineering)
-- 📦 Git, `uv` (Fast Python package management)
+<h3>📬 Connect with me:</h3>
+<p>
+  <a href="https://linkedin.com/in/asilbek-usmonov-9b1599399" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
+  <a href="https://github.com/asilbekusmonov-gh" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
+  <a href="https://t.me/asilbekusmonov" target="_blank"><img src="https://skillicons.dev/icons?i=telegram" alt="Telegram"></a>
+  <a href="mailto:asilbekusmonovv17@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail"></a>
+</p>
 
----
+<hr>
+
+<h3>🛠 Languages and Tools:</h3>
+<p>
+  <!-- Agar baribir Frontend yoki FastAPI ni qo'shmoqchi bo'lsangiz tepadagi url oxiriga: fastapi,react,nextjs yozib qo'shishingiz mumkin -->
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git,postman" alt="Skills" />
+</p>
+
+<hr>
+
+<h3>🤖 AI & Productivity:</h3>
+<p>
+  <img src="https://img.shields.io/badge/CLAUDE_CODE-D97757?style=for-the-badge&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/GEMINI_CLI-8E75B2?style=for-the-badge&logoColor=white" alt="Gemini CLI">
+  <img src="https://img.shields.io/badge/PROMPT_ENGINEERING-1C71D8?style=for-the-badge&logoColor=white" alt="Prompt Engineering">
+  <img src="https://img.shields.io/badge/AI--ASSISTED_DEV-26A269?style=for-the-badge&logoColor=white" alt="AI Assisted Dev">
+  <img src="https://img.shields.io/badge/ANTIGRAVITY-4285F4?style=for-the-badge&logoColor=white" alt="Antigravity">
+</p>
+<p><i>I build robust backend features through AI-assisted development — pairing Claude Code & Gemini CLI for code, prompt engineering for precise delegation, and visual browser-driven design (Antigravity) for UI iteration.</i></p>
+
+<hr>
+
+</div>
 
 ### 🚀 Featured Projects
 
@@ -30,12 +47,12 @@ I'm a passionate **Software Engineer** based in Tashkent, Uzbekistan. I speciali
 A production-grade REST API for a freelance service marketplace (similar to Fiverr/Upwork) built for the Central Asian market. 
 - **Features:** Comprehensive role-based permissions (Client/Worker), order lifecycle management, background email notifications, city/district filtering, and auto-calculated worker ratings via Django signals.
 - **Architecture:** Fully containerized with Docker. Features a robust CI/CD pipeline via GitHub Actions that automatically lints, runs a suite of Pytest tests, and deploys to Railway.
-- **Tech:** Django, DRF, PostgreSQL, Redis, Celery, Docker, Pytest, GitHub Actions.
+- **Tech:** Python, Django, DRF, PostgreSQL, Redis, Celery, Docker, Pytest, GitHub Actions.
 
 #### [QuizPilot](https://github.com/asilbekusmonov-gh/QuizPilot)
-A modern, AI-powered platform and Telegram Mini App for interactive learning.
+A modern, AI-powered platform for interactive learning.
 - **Features:** Instantly generate quizzes and flashcards from PDFs using AI, host live multiplayer Kahoot-style lobbies, and seamless Telegram auto-login via `initData` validation.
-- **Tech:** Django, Next.js, Celery, Redis, Google Gemini, Telegram WebApp API.
+- **Tech:** Django, Celery, Redis, Google Gemini, Telegram WebApp API, WebSockets.
 
 ---
 
@@ -46,9 +63,3 @@ A modern, AI-powered platform and Telegram Mini App for interactive learning.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asilbekusmonov-gh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
 
----
-
-### 📫 Let's Connect!
-
-- 💼 **LinkedIn:** [linkedin.com/in/asilbek-usmonov-9b1599399](https://www.linkedin.com/in/asilbek-usmonov-9b1599399/)
-- 📧 **Email:** [asilbekusmonovv17@gmail.com](mailto:asilbekusmonovv17@gmail.com)
