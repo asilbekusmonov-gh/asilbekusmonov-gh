@@ -21,11 +21,12 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 
 <h3>🛠 Languages and Tools:</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,linux,git" alt="Skills" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery">
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest">
 </p>
 
 <hr>
@@ -36,8 +37,9 @@ I specialize in building robust backend architectures, scalable APIs, and automa
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
   <img src="https://img.shields.io/badge/GitHub_Copilot-2b3137?style=for-the-badge&logo=github-copilot&logoColor=white" alt="GitHub Copilot">
   <img src="https://img.shields.io/badge/Prompt_Engineering-1C71D8?style=for-the-badge&logoColor=white" alt="Prompt Engineering">
+  <img src="https://img.shields.io/badge/ANTIGRAVITY-4285F4?style=for-the-badge&logoColor=white" alt="Antigravity">
 </p>
-<p><i>I actively leverage AI tools (like ChatGPT, Claude, and Copilot) to maximize productivity, accelerate code generation, and automate routine tasks. This allows me to focus on solving complex business logic and designing scalable backend architectures.</i></p>
+<p><i>I actively leverage AI tools (like ChatGPT, Claude, Copilot, and Antigravity) to maximize productivity, accelerate code generation, and automate routine tasks. This allows me to focus on solving complex business logic and designing scalable backend architectures.</i></p>
 
 <hr>
 
