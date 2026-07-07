@@ -11,9 +11,9 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 
 <h3>📬 Connect with me:</h3>
 <p>
-  <a href="https://linkedin.com/in/asilbek-usmonov-9b1599399" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/usmonov-asilbek/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/asilbekusmonov-gh" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
-  <a href="https://t.me/asilbekusmonov" target="_blank"><img src="https://skillicons.dev/icons?i=telegram" alt="Telegram"></a>
+  <a href="https://t.me/asilbekusmonov" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48" alt="Telegram"></a>
   <a href="mailto:asilbekusmonovv17@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail"></a>
 </p>
 
@@ -21,8 +21,8 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 
 <h3>🛠 Languages and Tools:</h3>
 <p>
-  <!-- Agar baribir Frontend yoki FastAPI ni qo'shmoqchi bo'lsangiz tepadagi url oxiriga: fastapi,react,nextjs yozib qo'shishingiz mumkin -->
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git,postman" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx,linux,git,swagger" alt="Skills" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery">
 </p>
 
 <hr>
@@ -62,4 +62,3 @@ A modern, AI-powered platform for interactive learning.
   <img src="https://github-readme-stats.vercel.app/api?username=asilbekusmonov-gh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Asilbek's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asilbekusmonov-gh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
-
