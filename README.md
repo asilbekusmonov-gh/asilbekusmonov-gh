@@ -13,7 +13,7 @@ I specialize in building robust backend architectures, scalable APIs, and automa
 <p>
   <a href="https://www.linkedin.com/in/usmonov-asilbek/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/asilbekusmonov-gh" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
-  <a href="https://t.me/UsmonovAsiIbek" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48" alt="Telegram"></a>
+  <a href="https://t.me/asiIbeg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="48" height="48" alt="Telegram"></a>
   <a href="mailto:asilbekusmonovv17@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail"></a>
 </p>
 
