@@ -59,10 +59,3 @@ A modern, AI-powered platform for interactive learning.
 - **Tech:** Django, Celery, Redis, Google Gemini, Telegram WebApp API, WebSockets.
 
 ---
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asilbekusmonov-gh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Asilbek's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asilbekusmonov-gh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
